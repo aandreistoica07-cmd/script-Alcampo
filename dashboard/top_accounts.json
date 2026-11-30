@@ -1,21 +1,33 @@
 [
   {
-    "email": "carmeta662010@hotmail.com",
-    "password": "Carmeta.66",
-    "balance": 3.27,
-    "card_number": "4002007594878"
-  },
-  {
     "email": "soniagb72@hotmail.com",
     "password": "Po3990bs",
     "balance": 3.08,
-    "card_number": "4002001635812"
+    "card_number": null
+  },
+  {
+    "email": "eloisagarcmont@hotmail.es",
+    "password": "Eloisa1812",
+    "balance": 3.0,
+    "card_number": "4003001680437"
+  },
+  {
+    "email": "araykarina@gmail.com",
+    "password": "Trillizos1516*",
+    "balance": 3.0,
+    "card_number": "4003005658951"
+  },
+  {
+    "email": "ranacho@yahoo.es",
+    "password": "Raquel22",
+    "balance": 2.45,
+    "card_number": "4003004538704"
   },
   {
     "email": "m2158xd@hotmail.com",
     "password": "Azuqueca1!",
     "balance": 1.66,
-    "card_number": "4002002347929"
+    "card_number": null
   },
   {
     "email": "dooh684@gmail.com",
@@ -30,12 +42,6 @@
     "card_number": "4004000216955"
   },
   {
-    "email": "j100873@hotmail.com",
-    "password": "jerHINgar13",
-    "balance": 1.2,
-    "card_number": "4002032081022"
-  },
-  {
     "email": "eloy.rakel@hotmail.es",
     "password": "Eloykkeloykk12",
     "balance": 1.2,
@@ -46,12 +52,6 @@
     "password": "Informatico123.",
     "balance": 1.17,
     "card_number": "4002025275261"
-  },
-  {
-    "email": "rubita06@hotmail.es",
-    "password": "Natalia92",
-    "balance": 1.15,
-    "card_number": "4002025823493"
   },
   {
     "email": "ruben.frias@hotmail.es",

@@ -4834,5 +4834,17 @@
         "error": 32,
         "success_rate": 93.75,
         "total_balance": 106.81
+    },
+    {
+        "id": 440,
+        "date": "2026-11-30T17:28:17.651939+00:00",
+        "version": "Multi-VM Matrix 2-Pass",
+        "duration": 180.0,
+        "checked": 513,
+        "success": 478,
+        "zero": 232,
+        "error": 35,
+        "success_rate": 93.18,
+        "total_balance": 111.05
     }
 ]
