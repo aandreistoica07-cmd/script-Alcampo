@@ -1,5 +1,11 @@
 [
   {
+    "email": "araykarina@gmail.com",
+    "password": "Trillizos1516*",
+    "balance": 3.0,
+    "card_number": "4003005658951"
+  },
+  {
     "email": "meritxell10@hotmail.es",
     "password": "Caramelo12",
     "balance": 3.0,
@@ -12,12 +18,6 @@
     "card_number": "4003008375800"
   },
   {
-    "email": "araykarina@gmail.com",
-    "password": "Trillizos1516*",
-    "balance": 3.0,
-    "card_number": "4003005658951"
-  },
-  {
     "email": "ranacho@yahoo.es",
     "password": "Raquel22",
     "balance": 2.45,
@@ -27,7 +27,7 @@
     "email": "maridelcura@hotmail.com",
     "password": "Mdelcura.10",
     "balance": 2.04,
-    "card_number": "4002024241571"
+    "card_number": null
   },
   {
     "email": "e_camara_f@yahoo.es",
@@ -51,7 +51,7 @@
     "email": "ruben.frias@hotmail.es",
     "password": "Morenaza1",
     "balance": 1.15,
-    "card_number": "4003001824398"
+    "card_number": null
   },
   {
     "email": "jcarees@hotmail.com",
