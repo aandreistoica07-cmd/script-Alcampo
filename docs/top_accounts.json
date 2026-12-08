@@ -1,20 +1,8 @@
 [
   {
-    "email": "pbcapdevila@gmail.com",
-    "password": "Castefa9",
-    "balance": 4.69,
-    "card_number": "4002003574201"
-  },
-  {
     "email": "yolanda_casao@hotmail.com",
     "password": "Alberto98",
     "balance": 4.15,
-    "card_number": null
-  },
-  {
-    "email": "ruben_esk@hotmail.com",
-    "password": "08460847Ruben",
-    "balance": 4.08,
     "card_number": null
   },
   {
@@ -39,7 +27,7 @@
     "email": "vicolandia_87@hotmail.com",
     "password": "Pilila87",
     "balance": 1.62,
-    "card_number": "4004005148886"
+    "card_number": null
   },
   {
     "email": "alex222en@gmail.com",
@@ -58,5 +46,17 @@
     "password": "Nolecnor1975",
     "balance": 1.41,
     "card_number": "4002001766721"
+  },
+  {
+    "email": "julenmartinez.jm@gmail.com",
+    "password": "Mrpingu.88",
+    "balance": 1.38,
+    "card_number": "4003014443395"
+  },
+  {
+    "email": "manuelop8@gmail.com",
+    "password": "48713067xX)",
+    "balance": 1.24,
+    "card_number": "4002004469414"
   }
 ]
