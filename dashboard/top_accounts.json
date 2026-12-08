@@ -1,45 +1,39 @@
 [
   {
-    "email": "anamaria.hututuc@gmail.com",
-    "password": "Anamaria1997",
-    "balance": 8.0,
-    "card_number": null
-  },
-  {
-    "email": "sebacarballo63@gmail.com",
-    "password": "Nico2014",
-    "balance": 6.0,
-    "card_number": "4003010375324"
+    "email": "pbcapdevila@gmail.com",
+    "password": "Castefa9",
+    "balance": 4.69,
+    "card_number": "4002003574201"
   },
   {
     "email": "yolanda_casao@hotmail.com",
     "password": "Alberto98",
     "balance": 4.15,
-    "card_number": "4003008910346"
+    "card_number": null
   },
   {
     "email": "ruben_esk@hotmail.com",
     "password": "08460847Ruben",
     "balance": 4.08,
-    "card_number": "4003003614461"
-  },
-  {
-    "email": "piliybernardo@hotmail.es",
-    "password": "Andrea2005",
-    "balance": 3.64,
-    "card_number": "4002000188760"
+    "card_number": null
   },
   {
     "email": "piluca2009@hotmail.es",
     "password": "Piluky65",
     "balance": 3.41,
-    "card_number": "4004003136281"
+    "card_number": null
   },
   {
     "email": "mchergueta94@gmail.com",
     "password": "Cerdorosa94",
     "balance": 3.0,
     "card_number": "4002013631772"
+  },
+  {
+    "email": "illel9298@hotmail.com",
+    "password": "Nela2011",
+    "balance": 3.0,
+    "card_number": "4003001246961"
   },
   {
     "email": "vicolandia_87@hotmail.com",
@@ -51,12 +45,18 @@
     "email": "alex222en@gmail.com",
     "password": "A78588225-p",
     "balance": 1.46,
-    "card_number": null
+    "card_number": "4003009695341"
   },
   {
     "email": "aliciavallssalas@yahoo.es",
     "password": "Cacadevaca21",
     "balance": 1.42,
     "card_number": null
+  },
+  {
+    "email": "ngarcia@elecnor.es",
+    "password": "Nolecnor1975",
+    "balance": 1.41,
+    "card_number": "4002001766721"
   }
 ]
