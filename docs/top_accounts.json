@@ -1,39 +1,9 @@
 [
   {
-    "email": "carmeta662010@hotmail.com",
-    "password": "Carmeta.66",
-    "balance": 3.0,
-    "card_number": "4002007594878"
-  },
-  {
-    "email": "aliciavallssalas@yahoo.es",
-    "password": "Cacadevaca21",
-    "balance": 1.42,
-    "card_number": "4003001954484"
-  },
-  {
-    "email": "ngarcia@elecnor.es",
-    "password": "Nolecnor1975",
-    "balance": 1.41,
-    "card_number": "4002001766721"
-  },
-  {
-    "email": "julenmartinez.jm@gmail.com",
-    "password": "Mrpingu.88",
-    "balance": 1.38,
-    "card_number": "4003014443395"
-  },
-  {
-    "email": "manuelop8@gmail.com",
-    "password": "48713067xX)",
-    "balance": 1.24,
-    "card_number": "4002004469414"
-  },
-  {
-    "email": "eloy.rakel@hotmail.es",
-    "password": "Eloykkeloykk12",
-    "balance": 1.2,
-    "card_number": null
+    "email": "aliciaznar@yahoo.es",
+    "password": "Reinica16",
+    "balance": 1.36,
+    "card_number": "4003011367205"
   },
   {
     "email": "rubita06@hotmail.es",
@@ -45,7 +15,7 @@
     "email": "ruben.frias@hotmail.es",
     "password": "Morenaza1",
     "balance": 1.15,
-    "card_number": null
+    "card_number": "4003001824398"
   },
   {
     "email": "javicaballerorodriguez@yahoo.es",
@@ -57,6 +27,36 @@
     "email": "jcarees@hotmail.com",
     "password": "0669Susana",
     "balance": 1.11,
+    "card_number": "4003003009847"
+  },
+  {
+    "email": "evarisutosan@yahoo.es",
+    "password": "shOgUn1960",
+    "balance": 1.11,
+    "card_number": "4004997777828"
+  },
+  {
+    "email": "yhernandezr@gmail.com",
+    "password": "Luciaesteban2008*",
+    "balance": 1.05,
+    "card_number": "4003000081945"
+  },
+  {
+    "email": "renniyoly@msn.com",
+    "password": "GataLila1",
+    "balance": 1.03,
     "card_number": null
+  },
+  {
+    "email": "jlchamizob@gmail.com",
+    "password": "Jeirce1967",
+    "balance": 1.01,
+    "card_number": "4002026591049"
+  },
+  {
+    "email": "joseantonio@folgar.es",
+    "password": "Ciclismo60",
+    "balance": 0.99,
+    "card_number": "4002014292323"
   }
 ]
