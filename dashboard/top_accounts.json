@@ -1,5 +1,17 @@
 [
   {
+    "email": "felicidadsalvador@yahoo.com",
+    "password": "MA7813gz",
+    "balance": 2.11,
+    "card_number": "4003001417996"
+  },
+  {
+    "email": "renniyoly@msn.com",
+    "password": "GataLila1",
+    "balance": 1.47,
+    "card_number": "4003007789110"
+  },
+  {
     "email": "aliciaznar@yahoo.es",
     "password": "Reinica16",
     "balance": 1.36,
@@ -36,27 +48,15 @@
     "card_number": "4004997777828"
   },
   {
+    "email": "ascenhv@yahoo.es",
+    "password": "Aa2012Pp",
+    "balance": 1.1,
+    "card_number": "4003000108222"
+  },
+  {
     "email": "yhernandezr@gmail.com",
     "password": "Luciaesteban2008*",
     "balance": 1.05,
-    "card_number": "4003000081945"
-  },
-  {
-    "email": "renniyoly@msn.com",
-    "password": "GataLila1",
-    "balance": 1.03,
     "card_number": null
-  },
-  {
-    "email": "jlchamizob@gmail.com",
-    "password": "Jeirce1967",
-    "balance": 1.01,
-    "card_number": "4002026591049"
-  },
-  {
-    "email": "joseantonio@folgar.es",
-    "password": "Ciclismo60",
-    "balance": 0.99,
-    "card_number": "4002014292323"
   }
 ]
