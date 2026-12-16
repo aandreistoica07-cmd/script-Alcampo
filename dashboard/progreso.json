@@ -1,12 +1,12 @@
 {
-  "total": 512,
-  "processed": 512,
-  "success": 463,
-  "money": 234,
-  "zero": 229,
-  "error": 49,
-  "total_balance": 109.84,
+  "total": 513,
+  "processed": 513,
+  "success": 468,
+  "money": 233,
+  "zero": 235,
+  "error": 45,
+  "total_balance": 98.6,
   "is_finished": true,
-  "timestamp": 1797328532.4348688,
-  "run_id": "run_1797327480_a5707f"
+  "timestamp": 1797385310.807938,
+  "run_id": "run_1797384289_5966cd"
 }
