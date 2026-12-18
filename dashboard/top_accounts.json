@@ -1,62 +1,62 @@
 [
   {
-    "email": "acmorali@hotmail.com",
-    "password": "Oriente59",
-    "balance": 4.17,
+    "email": "aliciasanchez7@yahoo.es",
+    "password": "Gonzalete10",
+    "balance": 3.0,
     "card_number": null
-  },
-  {
-    "email": "aliciaznar@yahoo.es",
-    "password": "Reinica16",
-    "balance": 3.14,
-    "card_number": "4003011367205"
-  },
-  {
-    "email": "relojius@gmail.com",
-    "password": "Inmortal1",
-    "balance": 1.24,
-    "card_number": "4004005766202"
   },
   {
     "email": "triki_lqf@hotmail.com",
     "password": "TYD1577tq",
     "balance": 1.2,
-    "card_number": "4003004442643"
+    "card_number": null
   },
   {
     "email": "rubita06@hotmail.es",
     "password": "Natalia92",
     "balance": 1.15,
-    "card_number": "4002025823493"
-  },
-  {
-    "email": "ruben.frias@hotmail.es",
-    "password": "Morenaza1",
-    "balance": 1.15,
     "card_number": null
-  },
-  {
-    "email": "javicaballerorodriguez@yahoo.es",
-    "password": "JxN280398",
-    "balance": 1.14,
-    "card_number": "4002007135507"
-  },
-  {
-    "email": "jcarees@hotmail.com",
-    "password": "0669Susana",
-    "balance": 1.11,
-    "card_number": "4003003009847"
-  },
-  {
-    "email": "evarisutosan@yahoo.es",
-    "password": "shOgUn1960",
-    "balance": 1.11,
-    "card_number": "4004997777828"
   },
   {
     "email": "ascenhv@yahoo.es",
     "password": "Aa2012Pp",
     "balance": 1.1,
-    "card_number": "4003000108222"
+    "card_number": null
+  },
+  {
+    "email": "sabi_scl@hotmail.com",
+    "password": "Fiatpunto1",
+    "balance": 0.89,
+    "card_number": null
+  },
+  {
+    "email": "fernandocuestalopez@gmail.com",
+    "password": "Tate_24.",
+    "balance": 0.88,
+    "card_number": null
+  },
+  {
+    "email": "gigi.oana22@yahoo.es",
+    "password": "Andreea29",
+    "balance": 0.88,
+    "card_number": null
+  },
+  {
+    "email": "juanmora2014.jm@gmail.com",
+    "password": "Juan1104",
+    "balance": 0.87,
+    "card_number": null
+  },
+  {
+    "email": "princesita.loly@hotmail.es",
+    "password": "Loly1971",
+    "balance": 0.85,
+    "card_number": null
+  },
+  {
+    "email": "nayras@yahoo.es",
+    "password": "Sefocuma1",
+    "balance": 0.85,
+    "card_number": null
   }
 ]
