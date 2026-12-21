@@ -1,45 +1,33 @@
 [
   {
-    "email": "fgvcia2@yahoo.es",
-    "password": "Ferran789",
-    "balance": 5.11,
-    "card_number": null
-  },
-  {
-    "email": "lilicachimba@hotmail.com",
-    "password": "Virginia2002",
-    "balance": 3.7,
-    "card_number": "4004000247898"
-  },
-  {
     "email": "jenniferruizfernandez0@gmail.com",
     "password": "Genova22091992",
     "balance": 3.68,
-    "card_number": "4002033245232"
-  },
-  {
-    "email": "tomeumoya@hotmail.es",
-    "password": "Biniss@lem1313",
-    "balance": 3.55,
-    "card_number": "4002000174527"
+    "card_number": null
   },
   {
     "email": "el_lobo_1989@hotmail.com",
     "password": "Erviru-120",
     "balance": 3.51,
-    "card_number": "4002008745743"
-  },
-  {
-    "email": "m2158xd@hotmail.com",
-    "password": "Azuqueca1!",
-    "balance": 3.0,
-    "card_number": "4002002347929"
+    "card_number": null
   },
   {
     "email": "aliciasanchez7@yahoo.es",
     "password": "Gonzalete10",
     "balance": 3.0,
     "card_number": "4002010313725"
+  },
+  {
+    "email": "irene.martinez12@alu.uclm.es",
+    "password": "73Ma28Ir",
+    "balance": 3.0,
+    "card_number": "4003005467546"
+  },
+  {
+    "email": "m2158xd@hotmail.com",
+    "password": "Azuqueca1!",
+    "balance": 3.0,
+    "card_number": "4002002347929"
   },
   {
     "email": "margoniz@hotmail.es",
@@ -51,12 +39,24 @@
     "email": "triki_lqf@hotmail.com",
     "password": "TYD1577tq",
     "balance": 1.86,
-    "card_number": null
+    "card_number": "4003004442643"
   },
   {
-    "email": "parron61@gmail.com",
-    "password": "46885529yY@2",
-    "balance": 1.28,
-    "card_number": null
+    "email": "rubita06@hotmail.es",
+    "password": "Natalia92",
+    "balance": 1.15,
+    "card_number": "4002025823493"
+  },
+  {
+    "email": "ruben.frias@hotmail.es",
+    "password": "Morenaza1",
+    "balance": 1.15,
+    "card_number": "4003001824398"
+  },
+  {
+    "email": "illel9298@hotmail.com",
+    "password": "Nela2011",
+    "balance": 1.14,
+    "card_number": "4003001246961"
   }
 ]
