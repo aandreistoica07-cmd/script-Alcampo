@@ -1,17 +1,5 @@
 [
   {
-    "email": "irene.martinez12@alu.uclm.es",
-    "password": "73Ma28Ir",
-    "balance": 3.0,
-    "card_number": "4003005467546"
-  },
-  {
-    "email": "aliciasanchez7@yahoo.es",
-    "password": "Gonzalete10",
-    "balance": 3.0,
-    "card_number": null
-  },
-  {
     "email": "monicaguerreromayer@gmail.com",
     "password": "Mguerrero1",
     "balance": 3.0,
@@ -21,7 +9,13 @@
     "email": "m2158xd@hotmail.com",
     "password": "Azuqueca1!",
     "balance": 3.0,
-    "card_number": "4002002347929"
+    "card_number": null
+  },
+  {
+    "email": "irene.martinez12@alu.uclm.es",
+    "password": "73Ma28Ir",
+    "balance": 3.0,
+    "card_number": "4003005467546"
   },
   {
     "email": "margoniz@hotmail.es",
@@ -33,7 +27,7 @@
     "email": "estepc2001@gmail.com",
     "password": "TysonLua20",
     "balance": 1.86,
-    "card_number": "4003011600548"
+    "card_number": null
   },
   {
     "email": "roberto.fojo@yahoo.es",
@@ -42,16 +36,22 @@
     "card_number": "4004003034952"
   },
   {
+    "email": "ruben.frias@hotmail.es",
+    "password": "Morenaza1",
+    "balance": 1.15,
+    "card_number": "4003001824398"
+  },
+  {
     "email": "rubita06@hotmail.es",
     "password": "Natalia92",
     "balance": 1.15,
     "card_number": "4002025823493"
   },
   {
-    "email": "ruben.frias@hotmail.es",
-    "password": "Morenaza1",
-    "balance": 1.15,
-    "card_number": "4003001824398"
+    "email": "javicaballerorodriguez@yahoo.es",
+    "password": "JxN280398",
+    "balance": 1.14,
+    "card_number": "4002007135507"
   },
   {
     "email": "illel9298@hotmail.com",
