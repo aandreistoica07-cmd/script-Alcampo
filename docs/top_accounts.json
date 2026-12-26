@@ -45,18 +45,18 @@
     "email": "margoniz@hotmail.es",
     "password": "Minumeroesel7",
     "balance": 2.25,
-    "card_number": "4002031773188"
+    "card_number": null
+  },
+  {
+    "email": "ngarcia@elecnor.es",
+    "password": "Nolecnor1975",
+    "balance": 2.23,
+    "card_number": "4002001766721"
   },
   {
     "email": "loscuervastreet@yahoo.es",
     "password": "Lv271011",
     "balance": 1.94,
     "card_number": "4003015180701"
-  },
-  {
-    "email": "dooh684@gmail.com",
-    "password": "CCndn2c1",
-    "balance": 1.91,
-    "card_number": "4002002825083"
   }
 ]
